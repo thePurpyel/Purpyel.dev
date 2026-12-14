@@ -420,6 +420,22 @@ hr {
 
 /* ITSS JOLLY TIME */
 
+.jolly {
+    font-weight: bold;
+    background: linear-gradient(90deg, #ff1a1a, #19c44a, #ff1a1a);
+    background-size: 200% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    animation: jolly-shift 3s linear infinite;
+}
+
+@keyframes jolly-shift {
+    from { background-position: 0% 50%; }
+    to { background-position: 200% 50%; }
+}
+
 .snowflake-area {
     position: fixed;
     inset: 0;
