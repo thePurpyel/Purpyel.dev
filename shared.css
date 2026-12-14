@@ -416,3 +416,45 @@ hr {
         padding: 10px;
     }
 }
+
+
+/* ITSS JOLLY TIME */
+
+.snowflake-area {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 9999;
+}
+
+.snowflake {
+    position: absolute;
+    top: -10vh;
+    font-size: 14px;
+    line-height: 1;
+    user-select: none;
+    will-change: transform;
+}
+
+.snowflake._md {
+    font-size: 21px;
+}
+
+.snowflake._lg {
+    font-size: 30px;
+}
+
+@keyframes flicker {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.2; }
+}
+
+@keyframes fall {
+    0% { transform: translate(0, 0) rotate(0deg); }
+    100% { transform: translate(20vw, 120vh) rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .snowflake-area { display: none; }
+}
